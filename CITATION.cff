@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it."
+title: "Accessible AI for Tuberculosis Detection"
+authors:
+  - family-names: "Hsu"
+    given-names: "Thiri Yamin"
+license: MIT
